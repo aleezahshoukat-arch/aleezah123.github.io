@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Special Friend 💖</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffd1dc, #ffe6f0);
+    text-align: center;
+    padding: 40px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #ff4d88;
+}
+
+button {
+    background-color: #ff4d88;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e6005c;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>For My Forever Friend 💕</h1>
+
+    <p>Before you scroll... I just want to say something from my heart 💗</p>
+
+    <h2>I’m Really Sorry 🥺</h2>
+    <p>
+        Agar meri kisi baat ne tumhe hurt kiya,
+        to main dil se sorry hoon.
+        Mera intention kabhi bhi tumhe dukh dena nahi tha.
+    </p>
+
+    <h2>Why You Matter To Me 💖</h2>
+    <p>
+        You are my safe place.<br>
+        You understand me without explaining.<br>
+        Tum meri life ka bohat important part ho.
+    </p>
+
+    <button onclick="showMessage()">Click If You Still Love Me 💞</button>
+
+    <p id="surprise" class="hidden">
+        Surpriseee 🥹💗  
+        Thank you for being in my life.  
+        I’m lucky to have you forever 💕
+    </p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("surprise").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
